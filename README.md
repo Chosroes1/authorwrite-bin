@@ -26,7 +26,7 @@
 
 ```bash
 sudo pacman -S --needed base-devel git
-git clone https://github.com/<your-account>/authorwrite-bin.git
+git clone https://github.com/Chsoroes1/authorwrite-bin.git
 cd authorwrite-bin
 ```
 
