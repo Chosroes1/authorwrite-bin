@@ -1,0 +1,7 @@
+# makepkg build artifacts
+/src/
+/pkg/
+/*.pkg.tar.*
+
+# Upstream binary, downloaded separately and never committed
+/authorwrite_*.deb
