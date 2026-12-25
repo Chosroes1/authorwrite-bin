@@ -2,7 +2,7 @@
 
 [作家助手](https://write.qq.com/)（内部名 `authorwrite`）的非官方 Arch Linux 打包。写手们可以在Arch上愉快地扑街了。  
 
-aur注册还没有开放，没办法传aur。不过本来就是不会太经常维护的东西，大概没关系的吧。  
+AUR注册还没有开放，没办法传AUR。不过本来就是不会太经常维护的东西，大概没关系的吧。  
 
 包名 `authorwrite-bin`，安装后的命令是 `authorwrite`。
 
