@@ -1,6 +1,10 @@
 # authorwrite-bin
 
-[作家助手](https://write.qq.com/)（内部名 `authorwrite`）的非官方 Arch Linux 打包。包名 `authorwrite-bin`，安装后的命令是 `authorwrite`。
+[作家助手](https://write.qq.com/)（内部名 `authorwrite`）的非官方 Arch Linux 打包。写手们可以在Arch上愉快地扑街了。  
+
+aur注册还没有开放，没办法传aur。不过本来就是不会太经常维护的东西，大概没关系的吧。  
+
+包名 `authorwrite-bin`，安装后的命令是 `authorwrite`。
 
 本仓库只包含 PKGBUILD、更新脚本和说明，**不包含应用的 `.deb` 或任何应用二进制**。应用及二进制版权归上海阅文信息技术有限公司所有；本仓库不是官方项目，也不代表官方支持。
 
